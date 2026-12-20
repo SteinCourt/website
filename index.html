@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Legend Sports Deutschland – Padelplätze für Deutschland</title>
-<meta name="description" content="Padelplätze der Marke Legend Sports für Deutschland: Tragwerk nach EN 1090 (EXC2), ESG nach EN 12150, Bemessung nach Eurocode 3 und DIN 18008. Lieferung und Verzollung inklusive, LED-Flutlicht serienmäßig, Dokumentation für den deutschen Markt.">
+<title>Padelplatz kaufen – SteinCourt | Legend Sports Deutschland (ab 17.000 €)</title>
+<meta name="description" content="Padelplätze von SteinCourt (Vertriebspartner Legend Sports) für Deutschland ab 17.000 € zzgl. MwSt.: Tragwerk nach EN 1090 (EXC2), ESG nach EN 12150, Stahl S235. Lieferung und Verzollung inklusive, LED-Flutlicht serienmäßig.">
 <style>
   :root{
     --ink:#0d1b2a; --ink-soft:#41525f; --bg:#ffffff; --bg-alt:#f4f7f6;
@@ -86,11 +86,13 @@
   .icon{width:44px;height:44px;border-radius:12px;background:#eaf7d6;
     display:grid;place-items:center;font-size:1.15rem;margin-bottom:18px}
 
+  /* --- VERBESSERTE BILD-DARSTELLUNG (Querformat, nichts abgeschnitten) --- */
+  .models-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:26px}
   .shot{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
-    background:#fff;margin:0}
-  .shot img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#e6ece9}
-  .shot figcaption{padding:14px 18px;font-size:.85rem;color:var(--ink-soft);line-height:1.5}
-  .shot figcaption strong{display:block;color:var(--ink);font-size:.95rem;margin-bottom:2px}
+    background:#fff;margin:0;display:flex;flex-direction:column}
+  .shot img{display:block;width:100%;height:auto;background:#e6ece9}
+  .shot figcaption{padding:16px 20px;font-size:.88rem;color:var(--ink-soft);line-height:1.5}
+  .shot figcaption strong{display:block;color:var(--ink);font-size:1rem;margin-bottom:2px}
   .shot .vis{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.06em;
     text-transform:uppercase;color:var(--accent-dark);background:#eaf7d6;
     padding:2px 7px;border-radius:5px;margin-left:6px;vertical-align:1px}
@@ -121,6 +123,7 @@
   .result{background:var(--ink);color:#fff;border-radius:14px;padding:22px;text-align:center}
   .result span{font-size:.78rem;color:#a9bccb;text-transform:uppercase;letter-spacing:.1em}
   .result b{display:block;font-size:1.85rem;color:var(--accent);letter-spacing:-.02em;margin-top:6px}
+  .result small{display:block;font-size:.84rem;color:#d6e2eb;margin-top:6px}
 
   details{border-bottom:1px solid var(--line);padding:20px 0}
   summary{font-weight:700;cursor:pointer;list-style:none;display:flex;
@@ -142,6 +145,8 @@
   .contact input::placeholder,.contact textarea::placeholder{color:#7d94a4}
   .contact input:focus,.contact textarea:focus{outline:2px solid var(--accent);border-color:transparent}
   .meta{display:grid;gap:8px;font-size:.92rem;color:#a9bccb}
+  .form-note{font-size:.78rem;color:#a9bccb;margin-top:4px;text-align:center}
+  .form-note a{color:var(--accent);text-decoration:underline}
   @media(max-width:920px){.contact{padding:34px}.contact-grid{grid-template-columns:1fr}.row{grid-template-columns:1fr}}
 
   footer{padding:44px 0;font-size:.85rem;color:var(--ink-soft)}
@@ -154,7 +159,7 @@
 
 <header>
   <div class="wrap nav">
-    <a href="#" class="logo"><span class="dot">◉</span> Legend Sports <span class="sub">Deutschland</span></a>
+    <a href="#" class="logo"><span class="dot">◉</span> SteinCourt <span class="sub">Legend Sports DE</span></a>
     <ul>
       <li><a href="#normen">Normen</a></li>
       <li><a href="#modelle">Modelle</a></li>
@@ -169,33 +174,32 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Padelplätze für Deutschland</span>
+      <span class="eyebrow">SteinCourt · Padelplätze für Deutschland</span>
       <h1>Legend Sports Padelplätze. Geplant, geliefert, betreut.</h1>
-      <p class="lead">Wir vertreiben die Courts von Legend Sports in Deutschland – mit
-        Tragwerk nach EN 1090 (EXC2), ESG-Verglasung nach EN 12150, Bemessung nach
-        Eurocode 3 und DIN 18008. Die Courts werden mit allen wesentlichen
-        Dokumenten für den deutschen Markt ausgeliefert. Lieferung und Verzollung
-        inklusive, LED-Flutlicht serienmäßig.</p>
+      <p class="lead">Als Vertriebspartner für Legend Sports liefern wir Padelplätze
+        direkt nach Deutschland – ohne teure Zwischenhändler. Mit Tragwerk nach
+        EN 1090 (EXC2), ESG-Verglasung nach EN 12150 und Stahl S235JRH. Lieferung
+        und Verzollung inklusive, LED-Flutlicht serienmäßig.</p>
       <div class="hero-cta">
         <a href="#rechner" class="btn btn-accent">Preis in 30 Sekunden schätzen</a>
         <a href="#modelle" class="btn btn-ghost">Modelle ansehen</a>
       </div>
       <div class="badges">
-        <span>EN 1090 · EN 12150 · DIN 18008</span>
-        <span>Europäischer Stahl S235JRH</span>
+        <span>EN 1090 · EN 12150 · S235JRH</span>
+        <span>Eurocode 3 &amp; DIN 18008 Statik optional</span>
         <span>LED-Flutlicht inklusive</span>
       </div>
     </div>
     <div class="hero-card">
       <h3>Panoramic Court</h3>
-      <p>Referenzkonfiguration, Lieferung frei Baustelle</p>
+      <p>Referenzkonfiguration, Lieferung bis Verein</p>
       <div style="margin-top:20px">
         <div class="spec"><span>Spielmaß</span><b>20 × 10 m</b></div>
         <div class="spec"><span>Glas</span><b>12 mm ESG</b></div>
         <div class="spec"><span>Stahl</span><b>S235JRH</b></div>
         <div class="spec"><span>Flutlicht</span><b>inklusive</b></div>
         <div class="spec"><span>Lieferzeit</span><b>8–10 Wochen</b></div>
-        <div class="spec"><span>Ab Preis</span><b>ab 17.200 €</b></div>
+        <div class="spec"><span>Ab Preis</span><b>ab 17.200 € netto</b></div>
       </div>
     </div>
   </div>
@@ -216,9 +220,9 @@
       <span class="eyebrow">Zertifiziert &amp; dokumentiert</span>
       <h2>Gebaut nach europäischer Norm. Nicht nach Gefühl.</h2>
       <p style="margin-top:14px">Tragwerk, Verglasung und Ausführung entsprechen den
-        einschlägigen EN- und DIN-Regelwerken. Die Courts sind mit den wesentlichen
-        Dokumenten für den deutschen Markt ausgestattet – Leistungserklärung,
-        CE-Kennzeichnung, Werkszeugnisse und Prüfberichte liegen dem Projekt bei.</p>
+        einschlägigen EN-Regelwerken. Die Courts werden mit allen wesentlichen
+        Dokumenten für den deutschen Markt ausgeliefert – Leistungserklärung,
+        CE-Kennzeichnung und Werkszeugnisse liegen dem Projekt bei.</p>
     </div>
     <div class="grid g3">
       <div class="card"><h3>EN 1090-1 / -2</h3>
@@ -227,14 +231,16 @@
       <div class="card"><h3>EN 12150-1 / -2</h3>
         <p>Thermisch vorgespanntes Sicherheitsglas (ESG) für alle Spielflächen –
           gekennzeichnet, mit werkseitiger Konformitätsbescheinigung.</p></div>
-      <div class="card"><h3>Eurocode 3</h3>
-        <p>Bemessung und Konstruktion der Stahlbauteile nach EN 1993 – inklusive
-          Wind- und Balllasten.</p></div>
-      <div class="card"><h3>DIN 18008</h3>
+      <div class="card"><h3>Eurocode 3 (in Vorbereitung)</h3>
+        <p>Statische Berechnung und Konstruktion der Stahlbauteile nach EN 1993 –
+          Typen- bzw. standortbezogene Berechnung über deutschen Partner-Statiker
+          in Vorbereitung / auf Anfrage.</p></div>
+      <div class="card"><h3>DIN 18008 (in Vorbereitung)</h3>
         <p>Bemessung der Glasbauteile nach deutscher Regel – maßgeblich für
-          Glasscheiben im gewerblichen und öffentlichen Bereich.</p></div>
+          Glasscheiben im gewerblichen und öffentlichen Bereich. Über Partner-Statiker
+          in Vorbereitung / auf Anfrage.</p></div>
       <div class="card"><h3>Stahl S235JRH</h3>
-        <p>Ausschließlich europäischer Baustahl nach EN 10219-1 für Hohlprofile –
+        <p>Baustahl nach EN 10219-1 für Hohlprofile –
           mit Werkszeugnis 3.1 nach EN 10204.</p></div>
       <div class="card"><h3>Dokumentation für Deutschland</h3>
         <p>Leistungserklärung, CE-Kennzeichnung, Werkszeugnisse 3.1, Prüfberichte
@@ -252,28 +258,28 @@
       <span class="eyebrow">Die Modelle</span>
       <h2>Drei Bauarten. Ein Normenpaket.</h2>
       <p>Alle Ausführungen mit Tragwerk nach EN 1090 (EXC2), ESG-Verglasung nach
-        EN 12150 und Bemessung nach Eurocode 3 und DIN 18008.</p>
+        EN 12150 und Stahl S235JRH.</p>
     </div>
-    <div class="grid g3">
+    <div class="models-grid">
 
       <figure class="shot">
         <img src="panoramic.jpg"
              alt="Panoramic Court mit Glaswänden und Netzaufsatz im Außenbereich"
-             loading="lazy" width="1024" height="768">
+             loading="lazy">
         <figcaption><strong>Panoramic Court</strong>Glas unten, Netzaufsatz oben</figcaption>
       </figure>
 
       <figure class="shot">
         <img src="superpanoramic.jpg"
              alt="Superpanoramic Court mit durchgehender Verglasung"
-             loading="lazy" width="1024" height="768">
+             loading="lazy">
         <figcaption><strong>Superpanoramic Court <span class="vis">Visualisierung</span></strong>Durchgehende Verglasung</figcaption>
       </figure>
 
       <figure class="shot">
         <img src="classic.jpg"
              alt="Classic Court mit Gitterelementen und dunklem Rahmen"
-             loading="lazy" width="1024" height="768">
+             loading="lazy">
         <figcaption><strong>Classic Court <span class="vis">Visualisierung</span></strong>Gitteraufbau, besonders robust</figcaption>
       </figure>
 
@@ -292,10 +298,10 @@
         <ul>
           <li>20 × 10 m, Stahlrahmen S235JRH</li>
           <li>Gitterelemente oben, Glas unten</li>
-          <li>LED-Flutlicht inklusive</li>
+          <li>Kunstrasen &amp; LED-Flutlicht inklusive</li>
           <li>Ideal für Vereine und Kommunen</li>
         </ul>
-        <div class="price"><b>ab 17.000 €</b>inkl. Lieferung, ohne Montage</div>
+        <div class="price"><b>ab 17.000 € netto</b>inkl. Lieferung, ohne Montage</div>
       </div>
       <div class="card prod">
         <span class="tag">Outdoor · Bestseller</span>
@@ -303,10 +309,10 @@
         <ul>
           <li>20 × 10 m, rahmenoptimierte Verglasung</li>
           <li>12 mm ESG nach EN 12150</li>
-          <li>LED-Flutlicht inklusive</li>
+          <li>Kunstrasen &amp; LED-Flutlicht inklusive</li>
           <li>Freie Sicht auf allen vier Seiten</li>
         </ul>
-        <div class="price"><b>ab 17.200 €</b>inkl. Lieferung, ohne Montage</div>
+        <div class="price"><b>ab 17.200 € netto</b>inkl. Lieferung, ohne Montage</div>
       </div>
       <div class="card prod">
         <span class="tag">Outdoor · Premium</span>
@@ -314,43 +320,43 @@
         <ul>
           <li>Durchgehende Verglasung ohne Stöße</li>
           <li>Minimale Profilansichten</li>
-          <li>LED-Flutlicht inklusive</li>
-          <li>Planung nach DIN 18008 inklusive</li>
+          <li>Kunstrasen &amp; LED-Flutlicht inklusive</li>
+          <li>12 mm ESG nach EN 12150</li>
         </ul>
-        <div class="price"><b>ab 18.800 €</b>inkl. Lieferung, ohne Montage</div>
+        <div class="price"><b>ab 18.800 € netto</b>inkl. Lieferung, ohne Montage</div>
       </div>
     </div>
-    <p class="hint">Orientierungswerte netto, inkl. Lieferung bis Bordsteinkante und
-      LED-Flutlicht. Montage auf Wunsch separat. Verbindliches Angebot nach
-      Standortprüfung.</p>
+    <p class="hint">Orientierungswerte netto zzgl. 19 % MwSt., inkl. Lieferung bis Bordsteinkante
+      und LED-Flutlicht (Entladung per Stapler/Kran bauseits). Fundament und Montage sind nicht
+      enthalten; auf Wunsch vermitteln wir gerne erfahrene Partnerfirmen.</p>
   </div>
 </section>
 
 <section id="vorteile">
   <div class="wrap">
     <div class="head">
-      <span class="eyebrow">Warum wir</span>
+      <span class="eyebrow">Warum SteinCourt</span>
       <h2>Erfahrung aus der Praxis, klare Abwicklung.</h2>
     </div>
     <div class="grid g3">
-      <div class="card"><div class="icon">🔍</div><h3>Unabhängige Beratung</h3>
-        <p>Wir empfehlen das Modell, das zu Ihrem Standort und Budget passt – nicht
-          das, an dem wir am meisten verdienen. Auch wenn es keins von uns ist.</p></div>
+      <div class="card"><div class="icon">🔍</div><h3>Direktimport ohne Zwischenhändler</h3>
+        <p>Schlanke Strukturen statt aufgeblähtem Vertriebsapparat – die Ersparnis
+          geben wir direkt an Vereine und Investoren weiter.</p></div>
       <div class="card"><div class="icon">📋</div><h3>Zoll &amp; EUSt inklusive</h3>
         <p>EORI, Zolltarif, Einfuhrumsatzsteuer und Fracht bis Bordsteinkante –
           transparent im Angebot enthalten.</p></div>
-      <div class="card"><div class="icon">💡</div><h3>Flutlicht serienmäßig</h3>
-        <p>LED-Flutlicht ist bei allen drei Modellen bereits enthalten – kein
-          Aufpreis, keine Nachrüstung nach der Montage.</p></div>
+      <div class="card"><div class="icon">💡</div><h3>Flutlicht &amp; Rasen serienmäßig</h3>
+        <p>Kunstrasen und LED-Flutlicht sind bei allen drei Modellen bereits enthalten –
+          kein Aufpreis, keine Nachrüstung nach der Montage.</p></div>
       <div class="card"><div class="icon">📄</div><h3>Dokumentation dabei</h3>
-        <p>Leistungserklärung, Werkszeugnisse, Prüfberichte und Wartungsunterlagen
-          in deutscher Sprache – wichtig für Kommunen und Fördermittel.</p></div>
+        <p>Leistungserklärung, Werkszeugnisse (EN 1090, EN 12150, S235) und
+          Wartungsunterlagen – wichtig für Vereine und Kommunen.</p></div>
       <div class="card"><div class="icon">🧾</div><h3>Rechnung in Euro</h3>
         <p>Deutscher Rechnungspartner, ordentliche Umsatzsteuer, Gewährleistung
           nach deutschem Recht.</p></div>
       <div class="card"><div class="icon">🤝</div><h3>Persönliche Beratung</h3>
-        <p>Wir geben unsere Erfahrung aus der Praxis weiter – ehrlich, wo wir
-          helfen können, und offen, wo wir es nicht können.</p></div>
+        <p>Ein fester Ansprechpartner aus Mainz – ehrlich, wo wir helfen können,
+          und offen, wo Sie lokale Partner benötigen.</p></div>
     </div>
   </div>
 </section>
@@ -369,14 +375,14 @@
           <p>Wir prüfen Maße, Untergrund und Zufahrt anhand Ihrer Fotos und Pläne
             und sagen offen, was passt.</p></div></div>
         <div class="step"><div><h3>Festpreisangebot</h3>
-          <p>Court, Fracht, Zoll, Einfuhrumsatzsteuer und LED-Flutlicht in einer Summe.</p></div></div>
+          <p>Court, Fracht, Zoll, Einfuhrumsatzsteuer, Rasen und LED-Flutlicht in einer Summe.</p></div></div>
         <div class="step"><div><h3>Produktion &amp; Qualitätskontrolle</h3>
           <p>Fertigungsfreigabe, Zwischenmeldung mit Fotos, Abnahme vor Verschiffung.</p></div></div>
         <div class="step"><div><h3>Transport &amp; Verzollung</h3>
           <p>Seefracht bis Hamburg oder Antwerpen, Zollabwicklung, Anlieferung zur Baustelle.</p></div></div>
         <div class="step"><div><h3>Lieferung &amp; Übergabe</h3>
-          <p>Anlieferung bis Bordsteinkante, Abnahme des Materials und Übergabe der
-            technischen Dokumentation. Montage auf Wunsch separat.</p></div></div>
+          <p>Anlieferung bis Bordsteinkante (Entladung bauseits), Abnahme des Materials
+            und Übergabe der Dokumentation. Montage-Vermittlung auf Wunsch separat.</p></div></div>
       </div>
     </div>
   </div>
@@ -389,8 +395,8 @@
         <span class="eyebrow">Orientierung</span>
         <h2>Was kostet mein Platz?</h2>
         <p style="margin-top:16px">Grobe Erstschätzung inklusive Lieferung innerhalb
-          Deutschlands und LED-Flutlicht. Für ein verbindliches Angebot brauchen wir
-          nur Postleitzahl und Untergrund.</p>
+          Deutschlands, Kunstrasen und LED-Flutlicht. Für ein verbindliches Angebot
+          brauchen wir nur Postleitzahl und Ausstattungswünsche.</p>
       </div>
       <div class="calc">
         <div class="field">
@@ -406,11 +412,13 @@
           <input type="number" id="anzahl" value="1" min="1" max="20">
         </div>
         <div class="result">
-          <span>Geschätzte Investition</span>
+          <span>Geschätzte Investition (netto)</span>
           <b id="summe">17.200 €</b>
+          <small id="brutto">inkl. 19 % MwSt.: 20.468 €</small>
         </div>
-        <p class="hint">Netto, inkl. Lieferung bis Bordsteinkante und LED-Flutlicht.
-          Ohne Montage. Konditionen für mehrere Plätze auf Anfrage.</p>
+        <p class="hint">Inkl. Lieferung bis Bordsteinkante (Entladung bauseits), Kunstrasen
+          und LED-Flutlicht. Ohne Fundament &amp; Montage. Der genaue Endpreis richtet sich
+          nach Lieferort und individuellen Wünschen.</p>
       </div>
     </div>
   </div>
@@ -420,31 +428,26 @@
   <div class="wrap" style="max-width:820px">
     <div class="head"><span class="eyebrow">FAQ</span><h2>Häufige Fragen</h2></div>
     <details open><summary>Ist ein Import aus China wirklich günstiger?</summary>
-      <p>Ja – bei gleicher Ausstattung liegen wir typischerweise deutlich unter
-        europäischen Händlerpreisen. Zoll, Fracht und LED-Flutlicht sind im
-        Angebot bereits enthalten, sodass Sie eine Gesamtsumme vergleichen können.</p></details>
-    <details><summary>Ist die Montage im Preis enthalten?</summary>
-      <p>Nein. Die Preise enthalten Lieferung bis Bordsteinkante, Verzollung und
-        LED-Flutlicht. Den Aufbau koordinieren wir auf Wunsch separat – sprechen
-        Sie uns auf Ihre Situation an.</p></details>
-    <details><summary>Wer haftet für die Produktsicherheit?</summary>
-      <p>Wir treten als Einführer auf und stellen die Konformität vollständig sicher:
-        EN 1090 für das Tragwerk, EN 12150 für die Verglasung, DIN 18008 für die
-        Glasbemessung, dazu CE-Kennzeichnung nach Bauproduktenverordnung und ein
-        benannter EU-Verantwortlicher. Die Courts werden mit allen wesentlichen
-        Dokumenten für den deutschen Markt ausgeliefert – die Unterlagen gehen mit
-        der Lieferung an Sie über, inklusive der Rechte, sie an Ihre Kunden
-        weiterzugeben.</p></details>
-    <details><summary>Welche Unterlagen erhalte ich für eine Ausschreibung?</summary>
-      <p>Leistungserklärung, CE-Kennzeichnung, Werkszeugnisse 3.1 nach EN 10204,
-        Prüfberichte zu Glas und Tragwerk sowie Montage- und Wartungsanleitung in
-        deutscher Sprache. Auf Wunsch vorab als PDF.</p></details>
+      <p>Ja – bei gleicher Ausstattung liegen wir durch den Direktimport ohne
+        Zwischenhändler deutlich unter vielen europäischen Händlerpreisen. Zoll,
+        Fracht, Rasen und LED-Flutlicht sind im Angebot bereits enthalten, sodass
+        Sie eine transparente Gesamtsumme vergleichen können.</p></details>
+    <details><summary>Sind Fundament und Montage im Preis enthalten?</summary>
+      <p>Nein. Die Preise enthalten Lieferung bis Bordsteinkante (Entladung per
+        Stapler/Kran bauseits), Verzollung, Kunstrasen und LED-Flutlicht. Auf Wunsch
+        stellen wir jedoch gerne den Kontakt zu erfahrenen Fachfirmen her, die den
+        Fundamentbau und die Montage übernehmen.</p></details>
+    <details><summary>Welche Dokumente und Statik-Nachweise erhalte ich?</summary>
+      <p>Die Courts werden mit den wesentlichen Nachweisen ausgeliefert: EN 1090 (EXC2)
+        für das Tragwerk, EN 12150 für das Sicherheitsglas sowie Materialzeugnis S235JRH.
+        Prüffähige deutsche Statikberechnungen nach Eurocode 3 und DIN 18008 lassen wir
+        aktuell über einen deutschen Statiker vorbereiten bzw. auf Anfrage erstellen.</p></details>
     <details><summary>Wie lange dauert die Lieferung?</summary>
-      <p>8–10 Wochen ab Auftragsbestätigung inklusive Seefracht und Verzollung.
-        Bei Lagerware in Deutschland auch kurzfristiger möglich.</p></details>
-    <details><summary>Kann ich Referenzen oder Muster sehen?</summary>
-      <p>Gerne – wir vermitteln Besichtigungen bestehender Anlagen und stellen
-        Materialmuster für Glas, Rahmen und Belag bereit.</p></details>
+      <p>In der Regel ca. 8–10 Wochen ab Auftragsbestätigung inklusive Seefracht
+        und Verzollung.</p></details>
+    <details><summary>Kann ich vorab Datenblätter oder Zeugnisse sehen?</summary>
+      <p>Gerne – schreiben Sie uns einfach eine kurze Nachricht. Wir senden Ihnen die
+        aktuellen technischen Unterlagen und Nachweise unverbindlich als PDF zu.</p></details>
   </div>
 </section>
 
@@ -456,11 +459,11 @@
           <h2>Lassen Sie uns rechnen.</h2>
           <p style="margin-top:14px">Schreiben Sie uns Standort, gewünschte Anzahl
             Plätze und den geplanten Zeitrahmen – Sie erhalten innerhalb von
-            48 Stunden ein Festpreisangebot.</p>
+            48 Stunden ein unverbindliches Festpreisangebot.</p>
           <div class="meta" style="margin-top:28px">
             <span>✉️ <a href="mailto:diepdlr@gmail.com" style="color:inherit">diepdlr@gmail.com</a></span>
             <span>📍 Schießgartenstraße 9a, 55116 Mainz</span>
-            <span>🏷️ Vertriebspartner</span>
+            <span>🏷️ SteinCourt · Vertriebspartner Legend Sports</span>
           </div>
         </div>
         <form id="anfrage">
@@ -474,6 +477,8 @@
           </div>
           <textarea name="nachricht" rows="4" placeholder="Anzahl Plätze, Zeitrahmen, Besonderheiten"></textarea>
           <button class="btn btn-accent" type="submit">Angebot anfragen</button>
+          <p class="form-note">Kein E-Mail-Programm eingerichtet? Schreiben Sie uns direkt an
+            <a href="mailto:diepdlr@gmail.com">diepdlr@gmail.com</a>.</p>
         </form>
       </div>
     </div>
@@ -483,14 +488,13 @@
 <footer>
   <div class="wrap foot">
     <div>
-      <strong>Legend Sports Deutschland</strong> · Vertriebspartner<br>
+      <strong>SteinCourt</strong> · Vertriebspartner Legend Sports Deutschland<br>
       Bela Stein · Schießgartenstraße 9a · 55116 Mainz<br>
       © 2026 – Alle Preise netto, zzgl. gesetzlicher Umsatzsteuer.
     </div>
     <ul>
       <li><a href="impressum.html">Impressum</a></li>
       <li><a href="datenschutz.html">Datenschutz</a></li>
-      <li><a href="#">AGB</a></li>
     </ul>
   </div>
 </footer>
@@ -499,10 +503,14 @@
   const typ = document.getElementById('typ');
   const anzahl = document.getElementById('anzahl');
   const summe = document.getElementById('summe');
+  const brutto = document.getElementById('brutto');
 
   function berechnen(){
     const n = Math.max(1, parseInt(anzahl.value) || 1);
-    summe.textContent = (parseInt(typ.value) * n).toLocaleString('de-DE') + ' €';
+    const nettoWert = parseInt(typ.value) * n;
+    const bruttoWert = Math.round(nettoWert * 1.19);
+    summe.textContent = nettoWert.toLocaleString('de-DE') + ' €';
+    brutto.textContent = 'inkl. 19 % MwSt.: ' + bruttoWert.toLocaleString('de-DE') + ' €';
   }
   [typ, anzahl].forEach(el => el.addEventListener('input', berechnen));
   berechnen();
