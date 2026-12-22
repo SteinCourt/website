@@ -1,0 +1,51 @@
+# Standard: Alle Suchmaschinen und Bots ausdrücklich einladen
+User-agent: *
+Allow: /
+
+# OpenAI / ChatGPT (Suche & Training)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Perplexity AI
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Google (Suche & Gemini)
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Anthropic / Claude
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Apple Intelligence & Meta AI
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+# Microsoft Bing (wichtig für Copilot & ChatGPT-Websuche)
+User-agent: Bingbot
+Allow: /
+
+# Verweis auf deine Sitemap
+Sitemap: https://steincourt.github.io/website/sitemap.xml

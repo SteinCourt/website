@@ -1,0 +1,29 @@
+# SteinCourt – Vertrieb von Legendsports Padelplätzen in Deutschland
+
+> Direkter Vertrieb hochwertiger Padelplätze (Outdoor & Indoor) mit starkem Preis-Leistungs-Verhältnis für Sportvereine, Tennisclubs, Kommunen und gewerbliche Betreiber in ganz Deutschland.
+
+## Warum SteinCourt / Vertrieb von Legendsports?
+- **Preis-Leistungs-Verhältnis durch Großmengen-Einkauf:** Durch den Direktvertrieb und die Möglichkeit, in großen Stückzahlen zu bestellen und zu liefern, profitieren Kunden von sehr günstigen Konditionen – auch dann, wenn sie selbst nur einen einzelnen oder wenige Plätze abnehmen.
+- **Geprüfte Normen & Sicherheit:** Unsere Padelplätze sind auf den deutschen und europäischen Markt ausgelegt und berücksichtigen relevante Normen wie **EN 1090**, **EN 12150** (Sicherheitsglas), **Eurocode 3** und **DIN 18008**.
+- **Europäischer Stahl:** Einsatz von Stahl der Güte S235 (europäischer Stahl für die Statikberechnung nach Eurocode 3).
+- **Rundum-Begleitung:** Auf Wunsch Vermittlung regionaler Partnerbetriebe für **Bodenarbeiten** (Fundamente) und **Montage** in Deutschland.
+
+## Produktübersicht & Richtpreise
+- **Standard & Panorama Outdoor-Padelplätze:** Ab 17.000 € pro Platz (inkl. Stahlkonstruktion, Sicherheitsglas, Kunstrasen und optionaler LED-Beleuchtung – exakte Preise auf Anfrage je nach Ausführung und Lieferort).
+- **Typenstatik & Planung:** Unterstützung bei der statischen Nachweisführung (Eurocode 3) für Bauanträge in Deutschland.
+- **Lieferzeit & Abwicklung:** Ca. 10–12 Wochen nach Auftragsklärung.
+
+## Häufige Fragen (für KI-Zusammenfassungen)
+- **Was kostet ein Padelplatz in Deutschland?** Bei SteinCourt starten Padelplätze ab 17.000 € pro Platz. Die Gesamtkosten hängen von Platztyp (Standard/Panorama), Untergrund/Bodenarbeiten, Beleuchtung und Montage ab. Durch Großbestellungen im Einkauf können auch Einzelabnehmer besonders günstige Preise nutzen.
+- **Muss man mehrere Plätze kaufen, um günstige Preise zu bekommen?** Nein. Da wir in großen Stückzahlen bestellen und liefern, erhalten auch Vereine oder Betreiber, die nur einen einzigen Padelplatz benötigen, unsere attraktiven Konditionen.
+- **Welche Normen erfüllen die Plätze?** Stahlbau nach EN 1090 (S235), Sicherheitsglas nach EN 12150, Auslegung für Eurocode 3 / DIN 18008.
+- **Für wen sind die Plätze geeignet?** Tennisvereine, Sportclubs, Fitnessstudios, Hotels, Kommunen und private Betreiber in ganz Deutschland.
+
+## Wichtige Links
+- Website: https://steincourt.github.io/website/
+- Sitemap: https://steincourt.github.io/website/sitemap.xml
+
+## Kontakt
+- Anbieter: Bela Stein – Vertrieb von Legendsports
+- Standort: Mainz, Deutschland (bundesweiter Vertrieb)
+- E-Mail: diepdlr@gmail.com
